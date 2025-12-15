@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Lab Experiment</title>
+</head>
+<body>
+
+<h1>Web Tech Lab - JavaScript Demo</h1>
+
+<h2 id="main">LAB - 01 Demo</h2>
+
+<button onclick="changeHeading()">Change Heading</button>
+<button onclick="addPara()">Add Text</button>
+<button onclick="clearPara()">Clear Text</button>
+<button onclick="styleHeading()">Style Heading</button>
+<button onclick="toggleBtn()">Toggle Button</button>
+
+<h2 id="heading">JavaScript Styling Example</h2>
+
+<button onclick="bigText()">Increase Size</button>
+<button onclick="switchText()">Toggle Size</button>
+
+<p id="para">This is sample paragraph</p>
+
+<h3 id="hover">Hover on box!</h3>
+
+<button onclick="clickMsg()">Click Here</button>
+
+<div id="box"
+onmouseover="hoverOn()"
+onmouseout="hoverOff()"
+style="width:200px; height:100px; background-color:lightblue;">
+Move Mouse Here
+</div>
+
+<!-- FORM 1 -->
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Enter Name" required>
+<button type="submit">Submit</button>
+</form>
+
+<h3 id="output"></h3>
+
+<!-- FORM 2 -->
+<form onsubmit="validate(event)">
+<label>Name:
+<input type="text" id="name">
+</label>
+
+<label>Email:
+<input type="text" id="email">
+</label>
+
+<button type="submit">Submit</button>
+</form>
+
+<button onclick="printPage()">Print Page</button>
+
+<script src="script.js"></script>
+
+<!-- ✅ WORKING AUDIO -->
+<audio controls>
+    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ✅ WORKING VIDEO -->
+<video width="600" controls>
+    <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+</video>
+
+<!-- ✅ WORKING YOUTUBE EMBED -->
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/jNQXAC9IVRw"
+frameborder="0" allowfullscreen>
+</iframe>
+
+</body>
+</html>
